@@ -21,6 +21,7 @@ def greeting(name):
         "message": "Hello, %s! Welcome to our site." % name
     }
     return out
+
 @app.get("/sum/<int:x>/<int:y>")
 def sum(x, y):
     out = {
